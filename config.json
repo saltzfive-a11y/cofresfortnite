@@ -1,0 +1,42 @@
+{
+  "diseno": {
+    "ancho": 329,
+    "alto": 106,
+    "escala": 1.0,
+    "color_fondo": "#D39E37",
+    "color_borde": "#A17A11",
+    "grosor_borde": 5,
+    "radio": 10,
+    "imagen": "assets/cofre.png",
+    "imagen_x": 5,
+    "imagen_y": 13,
+    "imagen_ancho": 123,
+    "imagen_alto": 79,
+    "numero_x": 134,
+    "numero_margen_derecho": 8,
+    "numero_tamano": 96,
+    "color_numero": "#FFFFFF",
+    "fuente": "assets/fuente.otf"
+  },
+  "deteccion": {
+    "modo": "cualquiera",
+    "sonido_activo": true,
+    "pantalla_activa": true,
+    "umbral_sonido": 0.55,
+    "umbral_pantalla": 0.8,
+    "espera_segundos": 3.0,
+    "ventana_ambos_segundos": 2.0,
+    "segundos_grabacion": 4.0
+  },
+  "atajos": {
+    "sumar": "F8",
+    "restar": "F7",
+    "grabar_sonido": "F9",
+    "capturar_zona": "F10"
+  },
+  "ventana": {
+    "x": 60,
+    "y": 60,
+    "siempre_encima": true
+  }
+}
